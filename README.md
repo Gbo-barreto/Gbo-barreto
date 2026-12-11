@@ -2,7 +2,7 @@
 
 **Estudante de Engenharia de Software em transição para Segurança da Informação**, com foco em segurança ofensiva ética (pentest e CTFs) e no caminho de **Security Engineer**.
 
-Trabalho num tabelionato de notas, onde lido todo dia com documentos sigilosos e dados pessoais sob a LGPD. Foi essa rotina que me fez querer entender, na prática, como sistemas são atacados e como protegê-los.
+Trabalho em um tabelionato de notas, onde lido todo dia com documentos sigilosos e dados pessoais sob a LGPD. Foi essa rotina que me fez querer entender, na prática, como sistemas são atacados e como protegê-los.
 
 ---
 
