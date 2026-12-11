@@ -1,8 +1,8 @@
 # Olá, eu sou o Guilherme 👋
 
-**Estudante de Engenharia de Software em transição para Segurança da Informação**, com foco em segurança ofensiva ética (pentest e CTFs) e no caminho de **Security Engineer**.
+**Estudante de Engenharia de Software em transição para Segurança da Informação**, com foco em segurança ofensiva ética (pentest e CTFs), interesse em SOC / Blue Team e prevenção a fraudes, no caminho de **Security Engineer**.
 
-Trabalho em um tabelionato de notas, onde lido todo dia com documentos sigilosos e dados pessoais sob a LGPD. Foi essa rotina que me fez querer entender, na prática, como sistemas são atacados e como protegê-los.
+Há mais de 10 anos trabalho em cartórios. Hoje sou escrevente em um tabelionato de notas, onde lido todo dia com documentos sigilosos e dados pessoais sob a LGPD. Foi essa rotina que me fez querer entender, na prática, como sistemas são atacados e como protegê-los.
 
 ---
 
@@ -26,9 +26,15 @@ Trabalho em um tabelionato de notas, onde lido todo dia com documentos sigilosos
 
 **Já uso no lab:** Kali Linux · VirtualBox · Nmap · Linux (terminal)
 
-**Programação:** JavaScript · HTML/CSS · Git
+**Programação:** JavaScript · React · Node.js · HTML/CSS · Git
 
 **Aprendendo agora:** Wireshark · Metasploit · Burp Suite · Python para segurança · redes (TCP/IP) · OWASP Top 10
+
+### 🎓 Formação e certificados
+
+- Engenharia de Software, Unicesumar (cursando)
+- Rocketseat: ReactJS · Introdução ao Node.js · JavaScript · Fundamentos de HTML e CSS · Git e GitHub · NLW Journey Fullstack
+- Em andamento: Google Cybersecurity Professional Certificate
 
 ### 🧭 Como eu trabalho
 
@@ -36,4 +42,4 @@ Trabalho em um tabelionato de notas, onde lido todo dia com documentos sigilosos
 
 ### 📫 Contato
 
-Me chame no LinkedIn (link aqui no perfil) para trocar ideia sobre segurança, estudos e oportunidades.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-barreto-oliveira/)
