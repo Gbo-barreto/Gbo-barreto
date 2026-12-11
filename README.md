@@ -20,7 +20,7 @@ Trabalho num tabelionato de notas, onde lido todo dia com documentos sigilosos e
 |---|---|
 | [homelab-pentest](https://github.com/Gbo-barreto/homelab-pentest) | Meu laboratório caseiro de pentest: como montei, rede isolada e diário dos exercícios |
 | [ctf-writeups](https://github.com/Gbo-barreto/ctf-writeups) | Writeups de CTF em português, com metodologia, aprendizados e como corrigir |
-| [projeto-agendamentos-](https://github.com/Gbo-barreto/projeto-agendamentos-) | Aplicação web de agendamentos (JavaScript, Webpack, json-server) |
+| [app-agendamentos](https://github.com/Gbo-barreto/app-agendamentos) | Aplicação web de agendamentos (JavaScript, Webpack, json-server) |
 
 ### 🛠️ Ferramentas e tecnologias
 
