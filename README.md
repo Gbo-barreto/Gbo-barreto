@@ -10,6 +10,7 @@ Há mais de 10 anos trabalho em cartórios. Hoje sou escrevente em um tabelionat
 
 - 🧪 Montei um **laboratório de hacking em casa** (VirtualBox, Kali Linux e Metasploitable 2 numa rede isolada) e documento cada exercício
 - 🗺️ Sigo um **plano de estudos de pentest de 12 semanas**, construído em cima desse laboratório
+- 🛡️ Comecei um **plano de Blue Team de 24 semanas** rumo a SOC N1: SIEM Wazuh, detecções e resposta a incidentes, documentado em [blue-team-lab](https://github.com/Gbo-barreto/blue-team-lab)
 - 🚩 Começando em **CTFs** (TryHackMe, VulnHub, HackTheBox Starting Point), com writeups em português
 - 🎓 Começando o **Google Cybersecurity Professional Certificate** (Coursera)
 - 💻 Cursando **Engenharia de Software** na Unicesumar
@@ -19,6 +20,7 @@ Há mais de 10 anos trabalho em cartórios. Hoje sou escrevente em um tabelionat
 | Projeto | O que é |
 |---|---|
 | [homelab-pentest](https://github.com/Gbo-barreto/homelab-pentest) | Meu laboratório caseiro de pentest: como montei, rede isolada e diário dos exercícios |
+| [blue-team-lab](https://github.com/Gbo-barreto/blue-team-lab) | Meu laboratório de defesa: SIEM Wazuh, detecções, investigação de alertas e resposta a incidentes |
 | [ctf-writeups](https://github.com/Gbo-barreto/ctf-writeups) | Writeups de CTF em português, com metodologia, aprendizados e como corrigir |
 | [app-agendamentos](https://github.com/Gbo-barreto/app-agendamentos) | Aplicação web de agendamentos (JavaScript, Webpack, json-server) |
 
